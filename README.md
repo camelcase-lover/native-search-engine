@@ -2,7 +2,7 @@
 
 A small C++20 in-memory search library exposed through a stable C ABI for Dart FFI.
 
-## Build and test (Linux)
+## Build and test (Linux and Windows)
 
 ```bash
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
