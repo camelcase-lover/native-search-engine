@@ -1,0 +1,19 @@
+Start testing: Dec 28 02:57 Pacific Standard Time
+----------------------------------------------------------
+1/1 Testing: search_tests
+1/1 Test: search_tests
+Command: "C:/Users/hentai/Downloads/native_search/build-x64/search_tests.exe"
+Directory: C:/Users/hentai/Downloads/native_search/build-x64
+"search_tests" start time: Dec 28 02:57 Pacific Standard Time
+Output:
+----------------------------------------------------------
+Success on test
+<end of output>
+Test time =   2.34 sec
+----------------------------------------------------------
+Test Passed.
+"search_tests" end time: Dec 28 02:57 Pacific Standard Time
+"search_tests" time elapsed: 00:00:02
+----------------------------------------------------------
+
+End testing: Dec 28 02:57 Pacific Standard Time
